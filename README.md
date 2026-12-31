@@ -25,7 +25,7 @@ The Starknet Snap allows users to **deploy Starknet accounts, make transactions 
 - [Dapp Integration Guide](#dapp-integration-guide)
   - [How to Install](#how-to-install)
   - [Interact with Starknet Snap's API](#interact-with-starknet-snaps-api)
-- [Tutorial](#tutorial)
+- [Tutorial & Troubleshooting](#tutorial--troubleshooting)
 - [Licenses](#licenses)
 
 ## Getting Started
